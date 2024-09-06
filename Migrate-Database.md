@@ -1,5 +1,14 @@
 # 1. Quản lý version 
+Semantic Versioning (SemVer).
+**Major** (Số đầu tiên): Tăng lên khi có thay đổi không tương thích ngược với phiên bản trước đó. Ví dụ: từ 1.0.0 lên 2.0.0.
 
+**Minor** (Số giữa): Tăng lên khi có thay đổi hoặc bổ sung tính năng mà không làm hỏng tính tương thích ngược. Ví dụ: từ 1.0.0 lên 1.1.0.
+
+**Patch** (Số cuối): Tăng lên khi có bản vá lỗi hoặc các sửa đổi nhỏ không làm thay đổi tính năng hoặc tương thích ngược. [Ví dụ: từ 1.0.0 lên 1.0.1]
+
+**Dấu gạch ngang** (-): Để thêm thông tin về phiên bản trước khi phát hành chính thức, như alpha, beta. Ví dụ: 1.0.0-alpha.
+
+**Ký tự đặc biệt** (+): Để thêm thông tin bổ sung, thường liên quan đến sửa đổi trong mã nguồn. [Ví dụ: 1.0.0+build123]
 
 # 2. Thông báo Bảo trì hệ thống
 

@@ -1,4 +1,5 @@
-# 1. Quản lý version 
+# 1. Kiểm tra thay đổi
+1.1. Quản lý version - Đặt tên file migration theo version
 Semantic Versioning (SemVer).
 **Major** (Số đầu tiên): Tăng lên khi có thay đổi không tương thích ngược với phiên bản trước đó. Ví dụ: từ 1.0.0 lên 2.0.0.
 
@@ -9,6 +10,29 @@ Semantic Versioning (SemVer).
 **Dấu gạch ngang** (-): Để thêm thông tin về phiên bản trước khi phát hành chính thức, như alpha, beta. Ví dụ: 1.0.0-alpha.
 
 **Ký tự đặc biệt** (+): Để thêm thông tin bổ sung, thường liên quan đến sửa đổi trong mã nguồn. [Ví dụ: 1.0.0+build123]
+
+
+1.2. Kiểm tra thay đổi
+```
+  const migrationsDir = resolvePackagePath(
+    '@backstage/plugin-orchestrator-be-backend',
+    'migrations',
+  );
+  try {
+    const resMigration = await knex.migrate.list({
+      directory: migrationsDir,
+    });
+    console.log(resMigration)
+    return resMigration
+  } catch (error) {
+    console.log(error)
+  }
+}
+```
+
+Kết quả
+![image](https://github.com/user-attachments/assets/7de6048a-fe35-42af-b7ca-9e7d2911094e)
+
 
 # 2. Thông báo Bảo trì hệ thống
 

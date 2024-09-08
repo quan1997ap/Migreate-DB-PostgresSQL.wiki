@@ -1,6 +1,7 @@
 # 1. Kiểm tra thay đổi
 ## 1.1. Quản lý version - Đặt tên file migration theo version
 Semantic Versioning (SemVer).
+
 **Major** (Số đầu tiên): Tăng lên khi có thay đổi không tương thích ngược với phiên bản trước đó. Ví dụ: từ 1.0.0 lên 2.0.0.
 
 **Minor** (Số giữa): Tăng lên khi có thay đổi hoặc bổ sung tính năng mà không làm hỏng tính tương thích ngược. Ví dụ: từ 1.0.0 lên 1.1.0.

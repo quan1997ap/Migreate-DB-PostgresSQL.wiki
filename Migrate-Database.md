@@ -1,5 +1,5 @@
 # 1. Kiểm tra thay đổi
-1.1. Quản lý version - Đặt tên file migration theo version
+## 1.1. Quản lý version - Đặt tên file migration theo version
 Semantic Versioning (SemVer).
 **Major** (Số đầu tiên): Tăng lên khi có thay đổi không tương thích ngược với phiên bản trước đó. Ví dụ: từ 1.0.0 lên 2.0.0.
 
@@ -12,7 +12,7 @@ Semantic Versioning (SemVer).
 **Ký tự đặc biệt** (+): Để thêm thông tin bổ sung, thường liên quan đến sửa đổi trong mã nguồn. [Ví dụ: 1.0.0+build123]
 
 
-1.2. Kiểm tra thay đổi
+## 1.2. Kiểm tra thay đổi
 ```
   const migrationsDir = resolvePackagePath(
     '@backstage/plugin-orchestrator-be-backend',
